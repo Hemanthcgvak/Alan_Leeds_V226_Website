@@ -1,0 +1,21 @@
+/* V143: usability improvements without changing the approved section layouts. */
+.v143motion{background:transparent;color:inherit;border:1px solid #777;border-radius:6px;padding:8px 12px;font:inherit;cursor:pointer;margin-top:10px;min-height:44px;text-align:left}.v143motion:focus-visible{outline:2px solid #efdea0;outline-offset:3px}.v143motion small{font:inherit}
+html.v143-motion-off *,html.v143-motion-off *::before,html.v143-motion-off *::after{animation-play-state:paused!important;scroll-behavior:auto!important;transition-duration:0s!important}
+html.v143-motion-off .marquee-track{transform:none!important}html.v143-motion-off .marquee{overflow-x:auto!important}
+.v143still .v113play{display:none!important}.v143still .v113label{letter-spacing:.04em}.v143still .v113action{font-weight:600}.v143still .v113arrow{opacity:1}
+.v143mediahint{font-size:13px;line-height:1.5;margin:12px 0 0;opacity:.85}.v143mediahint a{text-decoration:underline;text-underline-offset:3px}
+.v143mediahint[hidden]{display:none!important}.v143notice{font-size:13px;line-height:1.5}.v143notice a{text-decoration:underline}
+@media(max-width:600px){.v143motion{width:100%;max-width:240px}}
+
+/* V144: concise section headings; no redundant side copy. */
+html body main .v144heading-only{display:block!important;grid-template-columns:minmax(0,1fr)!important;gap:0!important;min-height:0!important;}
+html body main .v144heading-only > div:first-child{width:100%!important;max-width:none!important;min-width:0;}
+html body main .v144heading-only h2{max-width:none!important;width:auto!important;overflow-wrap:break-word;}
+html body main .v144heading-only .v144brief-note{max-width:64ch!important;margin:10px 0 0!important;font-size:clamp(14px,1.2vw,17px)!important;line-height:1.55!important;}
+html body main .v137overview .v132storyband-grid.v144heading-only{display:block!important;gap:0!important;}
+html body main .v137overview .v132storyband-grid.v144heading-only h2{max-width:none!important;}
+html body main .v137galleryhead.v144heading-action{display:flex!important;flex-wrap:wrap!important;align-items:flex-end!important;justify-content:space-between!important;gap:16px 28px!important;}
+html body main .v137galleryhead.v144heading-action > div:first-child{flex:1 1 300px;min-width:0;}
+html body main .v137galleryhead.v144heading-action > div:last-child{flex:0 1 auto;min-width:0;}
+html body main .v137galleryhead.v144heading-action .v137galleryall{margin:0!important;}
+@media(max-width:600px){html body main .v137galleryhead.v144heading-action{align-items:flex-start!important;flex-direction:column!important;}html body main .v137galleryhead.v144heading-action > div:first-child{flex:0 1 auto;}}

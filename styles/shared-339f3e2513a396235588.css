@@ -1,0 +1,19 @@
+
+/* V152: scoped contrast and shared review navigation */
+html body main section .v118controls .v118dots button[data-v118-dot]::before,
+html body main section .v118controls .v118dots button[data-v118-dot]::after{content:none!important;display:none!important}
+html body main section .v118controls .v118dots button[data-v118-dot] .v152dot{display:block!important;width:6px!important;height:6px!important;border-radius:999px!important;background:#929297!important;opacity:1!important;pointer-events:none;transition:width .2s}
+html body main section .v118controls .v118dots button[data-v118-dot][aria-current="true"] .v152dot{width:20px!important;background:#a48740!important}
+html body main section.v60dark .v118controls .v118dots button[data-v118-dot][aria-current="true"] .v152dot{background:#efd58c!important}
+html body main section .v118controls .v118step:hover{background:#141416!important;color:#efd58c!important;outline:2px solid #b89955!important}
+html body main section .v118controls .v118step:focus-visible{outline:2px solid #a48740!important;outline-offset:3px}
+html body main section.v60light :is(.awards,.v46awards) :is(span,div){color:#45454a!important;-webkit-text-fill-color:#45454a!important;opacity:1!important}
+html body main section.v60light :is(.awards,.v46awards) strong{color:#886821!important;-webkit-text-fill-color:#886821!important;opacity:1!important}
+html body main section.v60dark :is(.awards,.v46awards) :is(span,div){color:#d4d1d8!important;-webkit-text-fill-color:#d4d1d8!important;opacity:1!important}
+html body main section.v60dark :is(.awards,.v46awards) strong{color:#efd58c!important;-webkit-text-fill-color:#efd58c!important;opacity:1!important}
+html body main section.v60light :is(.v46head,.v118head,.v141bio,.v131story) > :is(h2,p){color:#242126!important;-webkit-text-fill-color:currentColor!important;opacity:1!important}
+html body main section.v60light .eyebrow{color:#654780!important;-webkit-text-fill-color:currentColor!important;opacity:1!important}
+html body main section.v60dark .eyebrow{color:#efd58c!important;-webkit-text-fill-color:currentColor!important;opacity:1!important}
+html body main section.v141bio h2{color:#141416!important;-webkit-text-fill-color:currentColor!important}
+html body main section.v141bio .v46split > div > p{color:#414147!important;-webkit-text-fill-color:currentColor!important;opacity:1!important}
+@media(prefers-reduced-motion:reduce){.v152dot{transition:none!important}}

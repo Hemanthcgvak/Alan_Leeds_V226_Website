@@ -1,0 +1,22 @@
+
+body #primary-navigation > a,body #primary-navigation > .v43group{height:44px!important;min-height:44px!important;max-height:44px!important;align-items:center!important;box-sizing:border-box!important}
+body #primary-navigation > .v43group{display:flex!important;gap:6px!important}
+body .v118brand{width:100px!important;height:32px!important;display:flex!important;align-items:center!important;justify-content:flex-end!important;background:transparent!important;border:0!important;box-shadow:none!important;opacity:1!important}
+body .v118brand img{max-width:100%!important;max-height:100%!important;width:auto!important;height:auto!important;object-fit:contain!important}
+body .v118brand:not(:has(img)),body .v118brand .v137brandname{color:inherit!important;-webkit-text-fill-color:currentColor!important;opacity:1!important;visibility:visible!important;font-size:12px!important;font-weight:700!important}
+body .v118card .v118brand{color:inherit!important}
+body .v118card .v148picture{align-self:stretch!important;height:100%!important;min-height:0!important}
+body .v118card .v148picture img{height:100%!important;width:100%!important;object-fit:cover!important}
+body .v118track .v118card[hidden]{display:none!important}
+body .v123occasions .v123list{display:flex!important;flex-direction:column!important;overflow-y:auto!important;scrollbar-width:thin;scrollbar-color:#a08243 transparent;gap:0!important;border-left:2px solid #39363d!important;max-height:440px!important}
+body .v123occasions .v123choice{flex:1 0 78px!important;min-height:78px!important;outline:0!important;border:0!important;border-left:2px solid transparent!important;box-shadow:none!important;margin:0!important;border-radius:0 5px 5px 0!important;padding:12px 16px!important}
+body .v123occasions .v123choice[aria-pressed=true]{border:0!important;border-left:2px solid #e5cb90!important;box-shadow:none!important;outline:0!important;background:#26222e!important}
+body .v123occasions.v121light .v123choice[aria-pressed=true]{border-left-color:#a08243!important;background:#f5efe3!important}
+body .v123occasions .v123choice:focus-visible{outline:2px solid #a08243!important;outline-offset:-3px!important}
+body .v123occasions .v123name,body .v123occasions .v123choice small{display:inline!important;width:auto!important;max-width:none!important}
+body .v123occasions .v123choice small{font-size:clamp(12px,1vw,14px)!important}
+body .v123occasions .v123name{font-size:clamp(15px,1.3vw,19px)!important}
+body .v123occasions .v123visual{min-height:390px!important}
+body .v165contactintro{background:linear-gradient(110deg,#fff 20%,#f5effa 70%,#f5e8c9)!important;border-bottom:1px solid #e4d7bc!important}
+body .v165contactintro .wrap{border-left:3px solid #a08243;padding-left:24px!important}
+@media(max-width:760px){body .v123occasions .v123visual{min-height:0!important}body .v123occasions .v123list{max-height:340px!important}body .v123occasions .v123choice{flex-basis:68px!important;min-height:68px!important}}

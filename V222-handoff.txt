@@ -1,0 +1,20 @@
+ALAN LEEDS MAGIC & SPEAKING — V222 REFINEMENT
+Base: supplied Alan_Leeds_V221_Wix.zip (17 pages).
+
+OPEN: Extract the ZIP to a single directory. Open index.html in a browser, or serve the extracted directory with a static HTTP server. Preserve relative folder structure. This is a static website build, not a Wix Studio native import.
+
+WHAT CHANGED
+Shared: retained all 17 header/menu structures exactly, existing theme and existing booking dialog; added a direct service/location summary and contextual exploration action to key heroes, streamlined FAQ introductory filler, added responsive styles and focus treatments.
+Homepage: existing three cards plus signature wide Customized Magic feature retained; descriptive customer-oriented copy complements source quotes, explicitly names the fourth offering, and adds a gallery route within the biography.
+Corporate Events: format cards name and explain close-up, stage and mentalism; event-agenda scenarios and link to speaking; tailored magic route; reviews before performance gallery.
+Private Parties: removed repetitive cinematic sales section; prioritized format comparison and occasion selector; retained reviews and gallery; added tailored magic route.
+Six format pages: added visible breadcrumbs, best-fit/timing/setup summary, relevant customization link; proof before gallery, FAQs before related formats. No unverified durations, pricing or capacity invented.
+Customized Magic: retained the two real client-supplied examples, clearly marked illustrative photos; added broader concept possibilities, process reassurance and a contextual exploration action.
+Magic overview: removed duplicative private occasion selector; improved routing to event categories. Speaking: added direct hero summary and topic introduction. About: strengthened the connection between the existing three disciplines and client experience; gallery cross-link. Gallery: clarified the filtering workflow and added service route.
+SEO/AEO/GEO: updated description metadata, visible direct answers, local context and format-specific content; added visible breadcrumbs and matching BreadcrumbList JSON-LD to six detail pages; retained existing canonical URLs, organization/person/service schema, sitemap and robots. Search ranking/indexing/AI citation outcomes are not guaranteed.
+
+VERIFICATION
+All 17 headers match the V221 header markup. Checked 1,581 relative page/style/script/image references, all resolved; all JSON-LD blocks parse. Desktop 1440px and mobile 390px embedded Chromium renders checked for homepage, corporate, private, customized, corporate close-up, private stage, about and gallery (16 renders, no horizontal overflow or page JavaScript errors during render); availability dialog opened on both homepage widths. Standalone preview confirmed homepage and corporate page loading through selector; navigation via card not fully verified. No live submission attempted.
+
+LIMITATIONS / WIX DEPLOYMENT
+The beta Wix URL could not be retrieved; the uploaded V221 ZIP is the source of truth. Full historical project chat answer transcripts and critique DOCX were not available in this turn; changes are based on supplied V221 and available project discussion summaries. V221 does not contain local MP4 files; existing media slots/posters are preserved, and any remote playback/links and email handoff must be verified after Wix publication. The contact/availability flow is inherited and prepares an email inquiry rather than a guaranteed server-side submission. Confirm production canonical URL, live inquiry workflow, remote videos, review source links and accessibility before launch. The standalone preview is a local review aid; the ZIP is the deployable static build.

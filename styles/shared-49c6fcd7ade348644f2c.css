@@ -1,0 +1,8 @@
+
+@media(min-width:1151px){html body header.header.v66header nav.links{display:flex!important;align-items:center!important;gap:28px!important}html body header.header.v66header nav.links>a,html body header.header.v66header nav.links>.v43group{margin:0!important;padding-inline:0!important}html body header.header.v66header nav.links>.v43group{gap:4px!important}html body header.header.v66header nav.links>.v43group>a{padding-inline:0!important;margin:0!important}html body header.header.v66header nav.links>.v43group>details{margin:0!important;padding:0!important}}
+html body dialog.v48booking.v76booking .v48head{background:#17141d!important;color:#fff!important}
+html body dialog.v48booking.v76booking .v48head :is(h2,h3,#dialog-title){color:#fff!important}
+html body dialog.v48booking.v76booking .v48head p{color:#e1dce6!important}
+html body dialog.v48booking.v76booking .v48head :is(em,small,.eyebrow){color:#e6cb8e!important}
+html body main section :is(article.v118card,article.v69review) .v148picture{align-self:stretch!important;height:100%!important;max-height:none!important;overflow:hidden!important}
+html body main section :is(article.v118card,article.v69review) .v148picture img{height:100%!important;width:100%!important;max-height:none!important;object-fit:cover!important}

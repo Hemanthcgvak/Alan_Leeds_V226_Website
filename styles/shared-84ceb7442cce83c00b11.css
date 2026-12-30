@@ -1,0 +1,22 @@
+
+/* V153 compact booking, no nested cards */
+html body main section.v148booking{padding-block:clamp(24px,3vw,42px)!important}
+html body main section.v148booking .v60banner{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(190px,260px)!important;gap:12px 30px!important;padding:clamp(18px,2.5vw,32px)!important;min-height:0!important;align-items:center!important;background:#151517!important;color:#fff!important}
+html body main section.v148booking .v60banner>div:first-child{grid-column:1!important;grid-row:1!important;min-width:0}
+html body main section.v148booking .v60banner h2{font-size:clamp(24px,2.6vw,36px)!important;line-height:1.12!important;margin:6px 0 8px!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body main section.v148booking .v60banner p{color:#d4d1d8!important;-webkit-text-fill-color:#d4d1d8!important;margin:0!important;line-height:1.5!important}
+html body main section.v148booking .v60banner .eyebrow{color:#efd58c!important}
+html body main section.v148booking .v60actions{grid-column:2!important;grid-row:1 / span 2!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:center!important;gap:8px!important;margin:0!important;min-width:0!important}
+html body main section.v148booking .v60actions .button{background:#efd58c!important;color:#141416!important;-webkit-text-fill-color:#141416!important;min-height:46px!important;width:100%!important}
+html body main section.v148booking .v60secondary{color:#efd58c!important;-webkit-text-fill-color:#efd58c!important;text-align:center!important}
+html body main section.v148booking .v148booknote{display:none!important}
+html body main section.v148booking .v146plan{grid-column:1!important;grid-row:2!important;display:flex!important;flex-wrap:wrap!important;gap:8px 20px!important;padding:10px 0 0!important;margin:0!important;border:0!important;background:none!important}
+html body main section.v148booking .v146plan>span{display:inline-flex!important;align-items:center!important;gap:6px!important;background:none!important;border:0!important;padding:0!important;margin:0!important;color:#f1edf4!important;font-size:13px!important;box-shadow:none!important}
+html body main section.v148booking .v146plan>span i{color:#efd58c!important;font-style:normal}
+html body main section.v148booking .v153detail{font-size:12px!important;color:#d4d1d8!important}
+html body main section.v148booking .v153detail summary{cursor:pointer;color:#efd58c}
+html body main section.v148booking .v153detail ul{margin:8px 0 0;padding-left:18px}
+@media(max-width:700px){html body main section.v148booking .v60banner{grid-template-columns:minmax(0,1fr)!important;gap:12px!important}html body main section.v148booking .v60actions{grid-column:1!important;grid-row:auto!important}html body main section.v148booking .v146plan{grid-row:auto!important}}
+html body main #performance-gallery.v153dark{background:#101012!important;color:#fff!important}
+html body main #performance-gallery.v153dark .v72heading h2{color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body main #performance-gallery.v153dark .v72gallerylink{color:#efd58c!important;-webkit-text-fill-color:#efd58c!important}

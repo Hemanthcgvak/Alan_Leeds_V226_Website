@@ -1,0 +1,6 @@
+
+section[data-review-theme] .v118dots > button {all:unset!important;display:grid!important;place-items:center!important;width:24px!important;height:36px!important;cursor:pointer!important;background:transparent!important;box-shadow:none!important}
+section[data-review-theme] .v118dots > button::before,section[data-review-theme] .v118dots > button::after{content:none!important;display:none!important}
+section[data-review-theme] .v118dots > button .v152dot{display:block!important;width:6px!important;height:6px!important;border-radius:99px!important;background:#929297!important}
+section[data-review-theme] .v118dots > button[aria-current=true] .v152dot{width:22px!important;background:#a48740!important}
+section[data-review-theme] .v118dots > button:focus-visible{outline:2px solid #a48740!important}

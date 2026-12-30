@@ -1,0 +1,1 @@
+Homepage Why Alan Leeds section redesigned. Existing text and all other pages unchanged. New responsive black-and-gold value panel, custom inline SVG icons, subtle pointer hover, reduced motion support.

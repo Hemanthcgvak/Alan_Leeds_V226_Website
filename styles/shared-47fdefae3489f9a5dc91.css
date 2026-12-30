@@ -1,0 +1,33 @@
+
+.v123occasions .v123list{display:flex!important;flex-direction:column!important;gap:0!important}
+.v123occasions .v123choice{display:block!important;text-align:left!important;border:0!important;border-left:3px solid #7775!important;border-radius:0 8px 8px 0!important;box-shadow:none!important;background:transparent!important;padding:15px 20px!important;min-height:0!important;color:inherit!important;animation:none!important}
+.v123occasions .v123choice[aria-pressed=true]{border-left-color:#c5a35c!important;background:#a98ac51c!important}
+.v123occasions .v123choice:before,.v123occasions .v123choice:after{display:none!important}
+.v123occasions .v123choice .v123name,.v123occasions .v123choice small{color:inherit!important;display:block!important}
+.v123occasions .v123choice[aria-pressed=true] .v123name{color:#92702f!important}
+.v123occasions.dark .v123choice[aria-pressed=true] .v123name{color:#efd58c!important}
+.v123occasions .v123layout{align-items:center!important}
+.v123occasions .v123scene[hidden]{display:none!important}
+.v118head h2{max-width:none!important;text-wrap:balance!important}
+.v118track{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important}
+.v118track .v118card{display:flex!important;flex-direction:column!important;align-items:stretch!important;position:relative!important;min-width:0!important;width:auto!important;padding:16px!important;gap:12px!important;min-height:240px!important}
+.v118track .v118card[hidden]{display:none!important}
+.v118track .v148picture{display:none!important}
+.v118track .v118cardtop{position:static!important;display:flex!important;justify-content:center!important;min-height:52px!important}
+.v118track .v118brand{position:static!important;display:flex!important;align-items:center!important;justify-content:center!important;width:64px!important;height:64px!important;border-radius:50%!important;background:white!important;color:#161616!important;border:1px solid #c5a35c!important;overflow:hidden!important}
+.v118track .v118brand img{max-width:50px!important;max-height:45px!important;object-fit:contain!important}
+.v118track blockquote{font-size:clamp(15px,1.2vw,19px)!important;line-height:1.5!important;margin:0!important;flex:1!important}
+.v118track .v118cardfoot{position:static!important;display:flex!important;flex-wrap:wrap!important;gap:8px!important;margin-top:auto!important}
+.v118track .v118card:hover{box-shadow:0 0 0 2px #c5a35c,0 0 20px #9e79c655!important}
+.v161nav{display:inline-flex!important;align-items:center!important;gap:12px!important;padding:8px 12px!important;border:1px solid #8973a5!important;border-radius:9px!important;background:#f0ebf8!important;color:#171717!important;text-decoration:none!important;font-weight:600!important}
+.dark .v161nav{background:#25212c!important;color:white!important}
+.v161nav .v161arrow{display:grid!important;place-items:center!important;width:28px;height:28px;border-radius:50%;background:#ead69c;color:#171717!important}
+.v76direct{display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:center!important;gap:10px!important;padding:14px 0!important;border-top:1px solid #a99a8044!important}
+.v76direct a{display:inline-flex!important;align-items:center!important;padding:10px 15px!important;border:1px solid #b69a60!important;border-radius:8px!important;text-decoration:none!important;font-weight:700!important;color:inherit!important}
+.v161fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.v161fields label{display:flex;flex-direction:column;gap:6px;min-width:0}
+.v161fields input,.v161fields select{width:100%;min-width:0;box-sizing:border-box}
+.v161custom{padding:16px;border:1px solid #a98ac544;border-radius:10px;margin:16px 0}
+.v161story{padding:64px 0}.v161story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.v161story img{width:100%;border-radius:12px}.v161story h2{font-size:clamp(28px,3vw,42px)}
+@media(max-width:1100px){.v118track{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:700px){.v118track{grid-template-columns:1fr!important}.v161fields,.v161story .wrap{grid-template-columns:1fr!important}.v123occasions .v123layout{grid-template-columns:1fr!important}.v118head{flex-wrap:wrap!important}}

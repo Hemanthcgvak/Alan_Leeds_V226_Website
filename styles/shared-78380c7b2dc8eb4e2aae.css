@@ -1,0 +1,12 @@
+/* V158: continuous cinematic background, original brightness */
+main>section.hero.v97hero.v97hero.v93video>.v93back{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-height:none!important;opacity:1!important;filter:none!important;}
+main>section.hero.v97hero.v97hero.v93video>.v93back>video,main>section.hero.v97hero.v97hero.v93video>.v93back>.v109herofallback{inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:right center!important;filter:none!important;opacity:1!important;}
+main>section.hero.v97hero.v97hero.v93video>.hero-shade{background:linear-gradient(90deg,rgba(11,11,13,.96),rgba(11,11,13,.86) 28%,rgba(11,11,13,.56) 44%,rgba(11,11,13,.12) 61%,transparent 72%)!important;opacity:1!important;}
+main>section.hero.v97hero.v97hero.v93video>.wrap{justify-content:flex-start!important;}
+main>section.hero.v97hero.v97hero.v93video .hero-copy{width:min(100%,580px)!important;max-width:48%!important;text-align:left!important;}
+@media(max-width:900px){
+main>section.hero.v97hero.v97hero.v93video>.wrap{align-items:flex-end!important;padding-top:clamp(200px,55vw,390px)!important;padding-bottom:32px!important;}
+main>section.hero.v97hero.v97hero.v93video .hero-copy{width:100%!important;max-width:100%!important;}
+main>section.hero.v97hero.v97hero.v93video>.hero-shade{background:linear-gradient(0deg,rgba(11,11,13,.98),rgba(11,11,13,.90) 28%,rgba(11,11,13,.55) 50%,transparent 80%)!important;}
+main>section.hero.v97hero.v97hero.v93video>.v93back>video,main>section.hero.v97hero.v97hero.v93video>.v93back>.v109herofallback{object-position:65% center!important;}
+}

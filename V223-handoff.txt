@@ -1,0 +1,20 @@
+V223: removed direct section-heading paragraphs (hero copy and card content retained). Homepage 2x2 service layout; corporate/private 3-column format cards; customized stories alternating editorial rows; format galleries before reviews. Exact prior chat answers unavailable; layout choices are inferred from project summaries. No browser rendering test in this revision.
+{
+  "corporate-mentalism.html": 2,
+  "private-stage-magic.html": 2,
+  "client-reviews.html": 8,
+  "magic.html": 4,
+  "corporate-events.html": 3,
+  "private-mentalism.html": 2,
+  "private-close-up-magic.html": 2,
+  "gallery.html": 2,
+  "corporate-stage-magic.html": 2,
+  "event-planners.html": 2,
+  "customized-magic.html": 5,
+  "index.html": 4,
+  "speaking.html": 3,
+  "corporate-close-up-magic.html": 2,
+  "contact.html": 2,
+  "private-events.html": 3,
+  "about.html": 6
+}

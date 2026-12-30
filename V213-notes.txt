@@ -1,0 +1,9 @@
+V213: review dialogs show complete text when supplied, otherwise original stored excerpts with source links and clearly marked review summaries where independently retrieved. Google’s full review feed was inaccessible; existing Alexandria L. summary prioritized on relevant pages. Individual stars only when individually documented; platform averages are not individual ratings. Yelp original colored asset used because official new logo download unavailable. Award dates beneath images removed; original award artwork unchanged. Gallery featured showreel moved into grid; V210 video URL limitations remain. Source URLs retained; Bark profile https://www.bark.com/en/us/b/alan-leeds-magic/7GPe9/. The Bash https://www.thebash.com/magician/high-energy-magic-by-alan-leeds/feedback; GigSalad https://www.gigsalad.com/alan_leeds_magic_pleasanton.
+{
+  "cards": 102,
+  "callouts": 10,
+  "captions": 97,
+  "google_added": 5,
+  "profile_stars_removed": 44
+}
+Added Raj B. (Thumbtack) and Judy M. (GigSalad) as short excerpts plus clearly identified summaries from their public profile pages. New entries do not claim individual ratings. The Google Maps feed could not be retrieved; existing Google feedback is prioritized in relevant review groups. Yelp source link is unavailable for the stored testimonial. Full text is provided for complete reviews from the project; other entries link to original sources where available.

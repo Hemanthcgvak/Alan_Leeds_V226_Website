@@ -1,0 +1,65 @@
+/* V214 – review editorial system, independent of legacy button and heading styles */
+html body main .v197-card.v197-card.v197-card.v214-card {display:grid!important;grid-template-columns:minmax(0,27%) minmax(0,1fr)!important;grid-template-rows:1fr!important;position:relative!important;min-height:224px!important;height:auto!important;max-height:none!important;border:1px solid #3f3a3a!important;border-radius:15px!important;background:#19191c!important;color:#f7f4ef!important;box-shadow:0 5px 15px #0000000d!important;overflow:hidden!important;transform:none!important;transition:border-color .2s,box-shadow .2s!important;}
+html body main .v197-card.v197-card.v197-card.v214-card:before,html body main .v197-card.v197-card.v197-card.v214-card:after{display:none!important;content:none!important}
+html body main .v197-card.v197-card.v197-card.v214-card:hover{border-color:#a88e55!important;box-shadow:0 6px 22px #0002!important;transform:none!important}
+html body main .v197-card.v197-card.v197-card.v214-card.v214-textonly{grid-template-columns:minmax(0,1fr)!important;min-height:224px!important}
+html body main .v197-card.v197-card.v197-card.v214-card[hidden],html body main .v197-card.v197-card.v197-card.v214-card.v198-offpage{display:none!important}
+html body main .v214-card.v197-card.v197-card .v197-photo{height:auto!important;min-height:0!important;position:relative!important;margin:0!important;border-radius:0!important;align-self:stretch!important;overflow:hidden!important}
+html body main .v214-card.v197-card.v197-card .v197-photo img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;transform:none!important}
+html body main .v214-card.v197-card.v197-card .v197-copy{padding:18px 20px!important;gap:12px!important;display:flex!important;flex-direction:column!important;justify-content:flex-start!important;min-width:0!important}
+html body main .v214-card .v214-identity{display:flex!important;align-items:center!important;gap:10px!important;min-width:0!important}
+html body main .v214-card .v214-avatar{display:grid;place-items:center;flex:0 0 36px;height:36px;border:1px solid #5a4d33;border-radius:50%;background:#322b20;color:#efd58c;font:700 12px/1 system-ui,sans-serif;letter-spacing:.02em}
+html body main .v214-card .v214-person{display:grid;gap:3px;min-width:0;flex:1}
+html body main .v214-card .v214-person strong{color:#fff!important;-webkit-text-fill-color:#fff!important;font:700 15px/1.25 system-ui,sans-serif!important;overflow-wrap:anywhere}
+html body main .v214-card .v214-person small{color:#c9c5ce!important;-webkit-text-fill-color:#c9c5ce!important;font:400 12px/1.35 system-ui,sans-serif!important;overflow-wrap:anywhere}
+html body main .v214-card.v197-card.v197-card .v197-review-top{display:flex!important;justify-content:space-between!important;align-items:center!important;flex-wrap:wrap!important;min-height:23px!important;gap:5px 10px!important}
+html body main .v214-card.v197-card.v197-card .v197-brand{max-width:145px!important;min-height:22px!important;gap:5px!important;font:600 12px/1.25 system-ui,sans-serif!important;color:#f7f4ef!important;-webkit-text-fill-color:#f7f4ef!important}
+html body main .v214-card.v197-card.v197-card .v197-brand img{max-height:22px!important;max-width:100px!important}
+html body main .v214-card.v197-card.v197-card .v197-brand.v214-google img{width:18px!important;height:18px!important;max-height:18px!important;max-width:18px!important;flex:0 0 18px!important}
+html body main .v214-card.v197-card.v197-card .v197-stars{font-size:16px!important;letter-spacing:1px!important;line-height:1!important;color:#f0ce78!important;-webkit-text-fill-color:#f0ce78!important}
+html body main .v214-card.v197-card.v197-card blockquote{font:400 15px/1.55 system-ui,sans-serif!important;color:#f3f1ed!important;-webkit-text-fill-color:#f3f1ed!important;min-height:0!important;flex:1 0 auto!important;max-height:none!important;overflow:visible!important;text-align:left!important;overflow-wrap:anywhere!important;margin:0!important;padding:0!important;border:0!important}
+html body main .v214-card.v197-card.v197-card blockquote mark{font-weight:650!important;color:#f3d68d!important;-webkit-text-fill-color:#f3d68d!important;background:transparent!important}
+html body main .v214-card.v197-card.v197-card .v197-review-foot{display:flex!important;justify-content:flex-end!important;align-items:center!important;gap:8px!important;border-top:1px solid #39363c!important;padding-top:9px!important;margin-top:auto!important;min-height:0!important}
+html body main .v214-card.v197-card.v197-card .v213-more{background:transparent!important;color:#f2d48a!important;-webkit-text-fill-color:#f2d48a!important;border:1px solid #8e784c!important;border-radius:8px!important;min-height:36px!important;padding:8px 12px!important;font:650 12px/1.2 system-ui,sans-serif!important;box-shadow:none!important;text-decoration:none!important;gap:8px!important}
+html body main .v214-card .v213-more:after{content:'↗'!important;display:inline-block!important;font-size:14px!important;line-height:1!important;position:static!important;background:none!important;transform:none!important;opacity:1!important;color:inherit!important}
+html body main .v214-card.v197-card.v197-card .v213-more:is(:hover,:focus-visible){background:#efd58c!important;color:#171619!important;-webkit-text-fill-color:#171619!important}
+html body main :is(.v118track,.v197-proof-grid,.v69grid):has(.v214-card){gap:18px!important;align-items:stretch!important}
+html body main .v214-library-intro{margin:0 0 18px!important;color:#453f41!important;font:400 15px/1.65 system-ui,sans-serif!important}
+html body main .v214-all{display:flex;justify-content:center;margin-top:20px}
+html body main .v214-all-link{display:inline-flex;gap:12px;align-items:center;padding:11px 16px;border:1px solid #886626;border-radius:8px;color:#76551b!important;text-decoration:none!important;font-weight:650}
+html body main .v214-all-link:hover{background:#76551b;color:white!important;-webkit-text-fill-color:white!important}
+/* Dialog: separate stable header, scrollable review body, stable actions. */
+html body .v213-review-dialog{width:min(720px,calc(100% - 28px))!important;max-width:720px!important;max-height:calc(100dvh - 36px)!important;overflow:hidden!important;border-radius:18px!important;border-color:#655537!important;background:#19191c!important}
+html body .v213-review-dialog .v213-inner{display:flex!important;flex-direction:column!important;gap:0!important;padding:0!important;max-height:calc(100dvh - 38px)!important;overflow:hidden!important}
+html body .v213-review-dialog .v214-dialog-header{position:static!important;flex:0 0 auto;padding:22px 28px 18px;background:#19191c!important;border-bottom:1px solid #3f3a3f!important;display:grid;gap:13px}
+html body .v213-review-dialog .v213-brand{color:#fff!important;display:flex;align-items:center;gap:7px;font:650 14px system-ui,sans-serif}
+html body .v213-review-dialog .v213-brand img{max-height:24px!important;max-width:110px!important;object-fit:contain}
+html body .v213-review-dialog .v213-brand img[src*='google.svg']{width:22px!important;height:22px!important}
+html body .v213-review-dialog .v213-name{color:#fff!important;-webkit-text-fill-color:#fff!important;font:700 clamp(21px,3.8vw,30px)/1.2 system-ui,sans-serif!important}
+html body .v213-review-dialog .v213-context{color:#c9c5ce!important;margin:3px 0 5px!important;font:400 13px/1.4 system-ui,sans-serif!important}
+html body .v213-review-dialog .v213-rating{font-size:18px!important;line-height:1.25!important;color:#f0ce78!important}
+html body .v213-review-dialog .v214-dialog-scroll{overflow-y:auto;overscroll-behavior:contain;min-height:0;flex:1 1 auto;padding:24px 28px;scrollbar-color:#857044 #242125;scrollbar-width:thin}
+html body .v213-review-dialog .v213-body{font:400 16px/1.75 system-ui,sans-serif!important;color:#f7f4ef!important;-webkit-text-fill-color:#f7f4ef!important;overflow-wrap:anywhere!important}
+html body .v213-review-dialog .v213-body p{font:inherit!important;color:inherit!important;margin:0 0 1em!important}
+html body .v213-review-dialog .v213-body p:last-child{margin-bottom:0!important}
+html body .v213-review-dialog .v213-body mark{color:#f3d68d!important;-webkit-text-fill-color:#f3d68d!important;font-weight:700!important}
+html body .v213-review-dialog .v213-note{margin-top:18px!important;color:#c3bdc6!important;font-size:12px!important}
+html body .v213-review-dialog .v213-summary{margin-top:16px!important}
+html body .v213-review-dialog .v213-actions{position:static!important;flex:0 0 auto;display:flex!important;align-items:center!important;gap:12px!important;padding:16px 28px!important;background:#202024!important;border-top:1px solid #49434a!important;margin:0!important}
+html body .v213-review-dialog .v213-source{font:650 13px/1.25 system-ui,sans-serif!important;background:#efd58c!important;color:#171619!important;-webkit-text-fill-color:#171619!important;min-height:42px!important}
+html body .v213-review-dialog .v213-nav{min-height:42px!important;background:transparent!important;color:#efd58c!important;-webkit-text-fill-color:#efd58c!important}
+html body .v213-review-dialog .v213-nav:not(:disabled):hover{background:#efd58c!important;color:#171619!important;-webkit-text-fill-color:#171619!important}
+html body .v213-review-dialog .v213-close{border-radius:50%!important;width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important;display:grid!important;place-items:center!important;padding:0!important;line-height:1!important}
+@media(max-width:1050px){html body main .v214-card.v197-card.v197-card .v197-copy{padding:15px!important;gap:10px!important}}
+@media(max-width:700px){html body main .v197-card.v197-card.v197-card.v214-card{grid-template-columns:minmax(0,25%) minmax(0,1fr)!important;min-height:210px!important}html body main .v197-card.v197-card.v197-card.v214-card.v214-textonly{grid-template-columns:1fr!important}html body main .v214-card.v197-card.v197-card .v197-copy{padding:13px!important;gap:9px!important}html body main .v214-card.v197-card.v197-card blockquote{font-size:14px!important}html body main .v214-card .v214-avatar{height:30px;flex-basis:30px;font-size:10px}html body main .v214-card .v214-person strong{font-size:14px!important}html body main .v214-card .v214-person small{font-size:11px!important}html body main .v214-card.v197-card.v197-card .v213-more{min-height:40px!important}}
+@media(max-width:480px){html body .v213-review-dialog .v214-dialog-header{padding:16px 18px 13px}html body .v213-review-dialog .v214-dialog-scroll{padding:18px}html body .v213-review-dialog .v213-actions{padding:12px 18px!important;flex-direction:column!important;align-items:stretch!important;gap:9px!important}html body .v213-review-dialog .v213-body{font-size:15px!important}}
+/* Strong final text selectors prevent legacy serif/font-color rules on the review text. */
+html body main:is(#main-content,main):is(#main-content,main) .v214-card.v197-card.v197-card.v197-card blockquote,html body main:is(#main-content,main):is(#main-content,main) .v214-card.v197-card.v197-card.v197-card blockquote mark{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;font-size:15px!important;line-height:1.55!important;text-align:left!important;letter-spacing:0!important}
+html body main:is(#main-content,main):is(#main-content,main) .v214-card.v197-card.v197-card.v197-card blockquote{font-weight:400!important;color:#f5f3ef!important;-webkit-text-fill-color:#f5f3ef!important}
+html body main:is(#main-content,main):is(#main-content,main) .v214-card.v197-card.v197-card.v197-card blockquote mark{font-weight:700!important;color:#f3d68d!important;-webkit-text-fill-color:#f3d68d!important}
+html body main .v214-card .v213-more:after{content:none!important;display:none!important}
+@media(max-width:700px){html body main:is(#main-content,main):is(#main-content,main) .v214-card.v197-card.v197-card.v197-card blockquote,html body main:is(#main-content,main):is(#main-content,main) .v214-card.v197-card.v197-card.v197-card blockquote mark{font-size:14px!important}}
+/* Text-first library cards must span their entire width, even against legacy library layout rules. */
+html body main:is(#main-content,main):is(#main-content,main) .v69grid > article.v69review.v120librarycard.v197-card.v214-card.v214-textonly,html body main:is(#main-content,main):is(#main-content,main) .v214-card.v197-card.v197-card.v214-textonly{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:1fr!important;min-height:224px!important;max-height:none!important;height:auto!important;align-items:stretch!important}
+html body main:is(#main-content,main):is(#main-content,main) .v214-card.v214-textonly .v197-copy{grid-column:1/-1!important;width:100%!important;max-width:none!important;box-sizing:border-box!important;min-width:0!important}
+html body main:is(#main-content,main):is(#main-content,main) .v214-card.v214-textonly .v214-person{min-width:0!important}

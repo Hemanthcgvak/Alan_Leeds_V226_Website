@@ -1,0 +1,46 @@
+/* V217 final editorial and media layout */
+html body main#main-content .v214-card.v197-card.v197-card.v197-card{min-height:260px!important;height:auto!important;max-height:none!important;grid-template-columns:minmax(0,27%) minmax(0,1fr)!important;grid-template-rows:auto!important;overflow:hidden!important;align-items:stretch!important}
+html body main#main-content .v214-card.v197-card.v197-card.v197-card.v214-textonly{grid-template-columns:minmax(0,1fr)!important}
+html body main#main-content .v214-card.v197-card.v197-card .v197-copy{padding:18px 20px!important;gap:12px!important;min-width:0!important;display:flex!important;flex-direction:column!important;align-items:stretch!important}
+html body main#main-content .v214-card .v217-head{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;min-width:0!important}
+html body main#main-content .v214-card .v217-head .v214-identity{flex:1 1 auto!important;min-width:0!important;gap:9px!important}
+html body main#main-content .v214-card .v217-head .v214-person strong{font-size:15px!important;line-height:1.3!important;overflow-wrap:anywhere!important}
+html body main#main-content .v214-card .v217-head .v197-brand{flex:0 0 auto!important;max-width:100px!important;margin:0!important;display:flex!important;align-items:center!important;gap:5px!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:12px!important;white-space:nowrap!important}
+html body main#main-content .v214-card .v217-head .v197-brand img{max-width:88px!important;max-height:22px!important;object-fit:contain!important}
+html body main#main-content .v214-card .v217-head .v214-google img,html body .v213-review-dialog .v213-brand img[src*="google.svg"]{width:18px!important;height:18px!important;filter:grayscale(1) brightness(0) invert(1)!important}
+html body main#main-content .v214-card .v197-rating{margin:0!important;min-height:0!important;align-self:flex-start!important}
+html body main#main-content .v214-card .v197-rating:empty{display:none!important}
+html body main#main-content .v214-card.v197-card.v197-card blockquote{flex:1 0 auto!important;max-height:none!important;overflow:visible!important;display:block!important;-webkit-line-clamp:unset!important;line-height:1.6!important;min-height:0!important;white-space:normal!important}
+html body main#main-content .v214-card blockquote p{margin:0 0 .65em!important;color:inherit!important;font:inherit!important;line-height:inherit!important}
+html body main#main-content .v214-card blockquote p:last-child{margin-bottom:0!important}
+html body main#main-content .v214-card.v197-card.v197-card .v197-review-foot{justify-content:space-between!important;align-items:center!important;gap:10px!important;flex-wrap:wrap!important;margin-top:auto!important}
+html body main#main-content .v214-card .v217-event{color:#ddd8de!important;-webkit-text-fill-color:#ddd8de!important;font:500 12px/1.4 system-ui,sans-serif!important;min-width:0;flex:1 1 90px;overflow-wrap:anywhere}
+html body main#main-content .v214-card .v213-more{margin-left:auto!important;white-space:normal!important;text-align:center!important;min-height:42px!important}
+html body main#main-content .v214-card .v197-photo img{object-position:50% 24%!important}
+html body main#main-content .v214-card .v197-photo{background:#111113!important}
+html body main#main-content .v214-card[hidden],html body main#main-content .v214-card.v198-offpage{display:none!important}
+html body main#main-content .v113media-card .v113media-button,html body main#main-content .v70tile .v113media-button{display:block!important;flex:0 0 auto!important;height:auto!important;min-height:0!important;aspect-ratio:auto!important;position:relative!important;border:0!important;overflow:hidden!important;padding:0!important}
+html body main#main-content .v113media-card .v113frame,html body main#main-content .v70tile .v113frame{display:block!important;position:relative!important;aspect-ratio:16/10!important;height:auto!important;min-height:0!important;max-height:none!important;width:100%!important;background:#171619!important}
+html body main#main-content .v113frame img{object-fit:cover!important;object-position:50% 22%!important;padding:0!important;width:100%!important;height:100%!important;transform:none!important;filter:none!important}
+html body main#main-content .v113frame img.v110-portrait,html body main#main-content .v113frame[data-v217-portrait] img{object-fit:contain!important;object-position:center!important}
+html body main#main-content .v113frame:after{display:none!important}
+html body main#main-content .v217-media-title{display:block!important;position:static!important;padding:12px 15px!important;color:#fff!important;-webkit-text-fill-color:#fff!important;background:#19191c!important;font:600 14px/1.4 system-ui,sans-serif!important;min-height:46px!important;text-align:left!important;box-sizing:border-box!important;overflow-wrap:anywhere}
+html body main#main-content .v113media-card,html body main#main-content .v70tile{height:auto!important;min-width:0!important;overflow:hidden!important;display:flex!important;flex-direction:column!important}
+html body main#main-content .v113media-card[hidden],html body main#main-content .v70tile[hidden]{display:none!important}
+html body main#main-content .cm-story figure figcaption,html body main#main-content .v113label,html body main#main-content .v113action{display:none!important}
+html body main#main-content .v215-about-hero>.wrap.v215-about-grid{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)!important;align-items:end!important;gap:40px!important}
+html body main#main-content .v215-about-hero h1{color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:clamp(40px,5vw,68px)!important;line-height:1.06!important;max-width:100%!important}
+html body main#main-content .v215-about-hero h1 span{color:#efd58c!important;-webkit-text-fill-color:#efd58c!important;display:block!important}
+html body main#main-content .v215-about-photo{min-height:0!important;aspect-ratio:4/3!important;margin:0!important;background:#111113!important}
+html body main#main-content .v215-about-photo img{object-fit:contain!important;object-position:right center!important;width:100%!important;height:100%!important}
+html body main#main-content .v215-about-hero{background:linear-gradient(125deg,#111113,#1d1920)!important}
+html body .v213-review-dialog .v213-body{white-space:pre-line!important;overflow-wrap:anywhere!important}
+html body .v213-review-dialog .v213-brand{color:#fff!important;-webkit-text-fill-color:#fff!important}
+html body .v213-review-dialog .v213-close:hover{color:#171619!important;-webkit-text-fill-color:#171619!important;background:#efd58c!important}
+@media(max-width:900px){html body main#main-content .v214-card .v217-head .v214-avatar{display:none!important}html body main#main-content .v214-card.v197-card.v197-card .v197-copy{padding:15px!important}html body main#main-content .v215-about-hero>.wrap.v215-about-grid{grid-template-columns:1fr!important;gap:20px!important}.v215-about-copy{order:2}.v215-about-visual{order:1}}
+@media(max-width:700px){html body main#main-content .v214-card.v197-card.v197-card.v197-card:not(.v214-textonly){grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto!important}html body main#main-content .v214-card .v197-photo{height:clamp(150px,48vw,225px)!important;min-height:0!important}html body main#main-content .v214-card .v197-photo img{object-fit:cover!important;object-position:50% 28%!important}html body main#main-content .v214-card .v217-head .v214-avatar{display:grid!important}html body main#main-content .v214-card .v217-head .v214-person strong{font-size:14px!important}html body main#main-content .v214-card .v217-head .v197-brand{max-width:90px!important}html body main#main-content .v215-about-hero>.wrap.v215-about-grid{width:calc(100% - 36px)!important;padding:24px 0 34px!important;min-height:0!important}html body main#main-content .v215-about-hero h1{font-size:clamp(32px,9vw,48px)!important}}
+
+
+/* V221 — edge-to-edge review photographs. The photograph is cropped, never stretched. */
+html body main#main-content#main-content .v214-card.v197-card.v197-card .v197-photo{position:relative!important;align-self:stretch!important;overflow:hidden!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;min-width:0!important;min-height:0!important;}
+html body main#main-content#main-content .v214-card.v197-card.v197-card .v197-photo img{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;max-width:none!important;max-height:none!important;aspect-ratio:auto!important;object-fit:cover!important;object-position:var(--v221-focus,50% 24%)!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;transform:none!important;box-sizing:border-box!important;}

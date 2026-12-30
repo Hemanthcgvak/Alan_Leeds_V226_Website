@@ -1,0 +1,28 @@
+V197 — selected testimonials, not an exhaustive review feed. Original V196 library preserved, with new excerpts from GigSalad, The Bash and Bark text supplied in project conversation. Individual 5/5 rating documented for Erica R.; platform-level 5.0 shown explicitly as profile rating for GigSalad and The Bash, based on public profiles inspected at build. Other individual ratings not supplied. Gallery images illustrative. Master Branch · GigSalad spreadsheet not available.
+
+Erica R. | GigSalad | https://www.gigsalad.com/alan_leeds_magic_pleasanton/review/485331
+Lauren L. | The Bash | https://www.thebash.com/magician/high-energy-magic-by-alan-leeds/feedback
+Leah Taylor | SSFHA | existing website / supplied project text
+Chelsea I. | Ingenium | existing website / supplied project text
+Alexandria L. | Google | https://maps.google.com/?cid=6407299216618769284&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+Debra H. | Thumbtack | https://www.thumbtack.com/ca/san-francisco/magicians/alan-leeds-bay-area-magical-entertainment/service/215375503500035206?spotlightWebMarkupEnabled=1
+Lois S. | Yelp | existing website / supplied project text
+Josh V. | PG&E | existing website / supplied project text
+John E. | Rudolph and Sletten | existing website / supplied project text
+Shereen M. | Carta | existing website / supplied project text
+Jessica R. | Bark | existing website / supplied project text
+Aaron B. | SafetyChain | existing website / supplied project text
+Steve G. | Zillow | existing website / supplied project text
+Chris M. | GigSalad | https://www.gigsalad.com/alan_leeds_magic_pleasanton
+Yana B. | Thumbtack | https://www.thumbtack.com/ca/san-francisco/magicians/alan-leeds-bay-area-magical-entertainment/service/215375503500035206?spotlightWebMarkupEnabled=1
+Jo P. | The Bash | https://www.thebash.com/magician/high-energy-magic-by-alan-leeds/feedback
+Madelyn B. | Santa Clara Department of Social Services | existing website / supplied project text
+Jagdeep B. | Alan Leeds | existing website / supplied project text
+Shannon L. | GigSalad | https://www.gigsalad.com/alan_leeds_magic_pleasanton/review/467014
+Michelle H. | The Bash | https://www.thebash.com/magician/high-energy-magic-by-alan-leeds/feedback
+tiffany d. | The Bash | https://www.thebash.com/magician/high-energy-magic-by-alan-leeds/feedback
+Volker S. | GigSalad | https://www.gigsalad.com/alan_leeds_magic_pleasanton/review/402390
+Fiona C. | GigSalad | https://www.gigsalad.com/alan_leeds_magic_pleasanton/review/388349
+Lias | Bark | existing website / supplied project text
+Shuchi Gupta | Bark | existing website / supplied project text
+Karen Sze | Bark | existing website / supplied project text

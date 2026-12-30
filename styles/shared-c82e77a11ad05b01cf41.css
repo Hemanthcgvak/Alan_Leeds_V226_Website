@@ -1,0 +1,14 @@
+
+/* V151: inverse review palette, consistent ribbon geometry */
+html body main section.v151review{background:var(--v151-section)!important;color:var(--v151-heading)!important}
+html body main section.v151review .v118dots button[data-v118-dot]{background:transparent!important;border:0!important;box-shadow:none!important}
+html body main section.v151review .v118dots button[data-v118-dot]::before{content:none!important}
+html body main section.v151review .v118dots button[data-v118-dot]::after{background:var(--v151-dot)!important}
+html body main section.v151review .v118dots button[data-v118-dot][aria-current=true]::after{background:var(--v151-active)!important}
+html body main section.v151review .v118step:hover{outline:2px solid #b89955!important}
+html body main section.v151review article:is(.v118card,.v69review)::before{pointer-events:none}
+html body main section.v151review article:is(.v118card,.v69review) blockquote{opacity:1!important;visibility:visible!important;-webkit-text-fill-color:var(--v151-ink)!important;display:block!important}
+html body main section.v151review article:is(.v118card,.v69review) :is(.v118cardtop,.v118cardfoot,.v94ratingline,.v94footer){border:0!important}
+html body main section.v151review article:is(.v118card,.v69review) :is(.v118cardtop,.v118cardfoot,.v94ratingline,.v94footer)::before,html body main section.v151review article:is(.v118card,.v69review) :is(.v118cardtop,.v118cardfoot,.v94ratingline,.v94footer)::after{content:none!important}
+html body main section.v151review article:is(.v118card,.v69review):hover{border-color:#b89955!important}
+html body main .v151ribbon .marquee:hover .marquee-track,html body main .v151ribbon .marquee:focus-within .marquee-track{animation-play-state:paused!important}

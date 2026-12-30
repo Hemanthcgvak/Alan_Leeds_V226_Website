@@ -1,0 +1,1 @@
+Shortened homepage and event format cards; removed fit lines and Plan Your Experience labels. Original navigation and remaining content retained. Open index.html after extracting. For a routed local preview run python -m http.server 8000 in this folder, then open http://localhost:8000/.
